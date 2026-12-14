@@ -1,0 +1,13 @@
+<!-- @dsCard group="Cards" height=300 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="rv-demo"></div>
+<script>
+  var R = window.Riviera, h = React.createElement;
+  var night = document.documentElement.getAttribute('data-theme') === 'night';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style: {width: 300}}, h(R.PostCard, {date: '12 Dec 2026', title: 'Building a home screen from scratch', excerpt: 'Notes on drawing a HUD wallpaper one widget at a time, and what I would keep.', tags: ['KLWP', 'Android', 'Design']})));
+</script>
+</body>
+</html>

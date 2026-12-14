@@ -1,0 +1,133 @@
+/* Neon Riviera — generated from tokens.json. Do not edit by hand; edit tokens.json and regenerate. */
+:root, [data-theme="day"] {
+  --ground: #FFFFFF;
+  --surface: #F4FAFF;
+  --ink: #0B1E55;
+  --ink-2: #25397A;
+  --muted: #4A5A85;
+  --accent: #E0157A;
+  --accent-text: #C8126D;
+  --on-accent: #FFFFFF;
+  --accent-2: #19C3E6;
+  --accent-2-text: #0078A8;
+  --frame: #0B1E55;
+  --line: #BFD4EE;
+  --chip-line: #9FB4DE;
+  --chip-bg: #FFFFFF;
+  --track: #DDEAF7;
+  --rule: #19C3E6;
+  --outline: #0B1E55;
+  --control-border: #0B1E55;
+  --control-bg: #FFFFFF;
+  --control-ink: #0B1E55;
+  --control-active-bg: #0B1E55;
+  --control-active-ink: #FFFFFF;
+  --focus: #0078A8;
+  --monogram: #0B1E55;
+  --on-scene: #FFFFFF;
+  --on-scene-muted: #FFFFFF;
+  --on-scene-accent: #FFFFFF;
+  --scene-sky-top: #0A2A86;
+  --scene-sky-mid: #1F6FD6;
+  --scene-sky-haze: var(--scene-sky-horizon);
+  --scene-sky-horizon: #7FD0F5;
+  --scene-sea: #1A6FCF;
+  --scene-pool-deep: #2C9BE0;
+  --scene-pool-shallow: #7ED6F6;
+  --scene-lawn: #17A24A;
+  --scene-deck: #F3EEE4;
+  --scene-villa: #FFFFFF;
+  --scene-window: #0A2A86;
+  --scene-palm: #0C5530;
+  --scene-palm-light: #2E9E58;
+  --scene-tower: #A9C1E6;
+  --scene-neon-pink: #FF6FB0;
+  --scene-neon-cyan: #5FDDF0;
+  --mat: inset 0 0 0 6px #ffffff, inset 0 0 0 7px #19c3e6;
+  --glow-accent: none;
+  --glow-rule: none;
+  --glow-wordmark: none;
+  --glow-display: none;
+}
+[data-theme="night"] {
+  --ground: #090824;
+  --surface: #120F36;
+  --ink: #F2ECFF;
+  --ink-2: #D3CAEA;
+  --muted: #A397C4;
+  --accent: #FF2BD6;
+  --accent-text: #FF2BD6;
+  --on-accent: #0B0614;
+  --accent-2: #19F0FF;
+  --accent-2-text: #19F0FF;
+  --frame: #33296A;
+  --line: #33296A;
+  --chip-line: #3E3380;
+  --chip-bg: #120F36;
+  --track: #241C52;
+  --rule: #FF2BD6;
+  --outline: #19F0FF;
+  --control-border: #3E3380;
+  --control-bg: #120F36;
+  --control-ink: #D3CAEA;
+  --control-active-bg: #19F0FF;
+  --control-active-ink: #090824;
+  --focus: #19F0FF;
+  --monogram: #FF2BD6;
+  --on-scene: #F2ECFF;
+  --on-scene-muted: #D3CAEA;
+  --on-scene-accent: #19F0FF;
+  --scene-sky-top: #06051C;
+  --scene-sky-mid: #1A0F4A;
+  --scene-sky-haze: #5A1A6E;
+  --scene-sky-horizon: #B0307E;
+  --scene-sea: #100B38;
+  --scene-pool-deep: #1B3FA8;
+  --scene-pool-shallow: #3FD6F5;
+  --scene-lawn: #0B3D36;
+  --scene-deck: #5E66A0;
+  --scene-villa: #7F8CC4;
+  --scene-window: #FFD36E;
+  --scene-palm: #0B0D36;
+  --scene-palm-light: #5A2A7E;
+  --scene-tower: #120E30;
+  --scene-neon-pink: #FF2BD6;
+  --scene-neon-cyan: #19F0FF;
+  --mat: inset 0 0 0 6px #090824, inset 0 0 0 7px #19f0ff, 0 0 22px -8px rgba(255, 43, 214, 0.6);
+  --glow-accent: 0 0 16px -4px #ff2bd6;
+  --glow-rule: 0 0 8px #ff2bd6;
+  --glow-wordmark: 0 0 18px rgba(255, 43, 214, 0.55);
+  --glow-display: 0 0 18px rgba(25, 240, 255, 0.35);
+}
+:root {
+  --space-1: 4px;
+  --space-mat: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 40px;
+  --radius-none: 0;
+  --radius-switch: 13px;
+  --radius-round: 50%;
+  --control-height: 44px;
+  --segment-height: 38px;
+  --chip-height: 26px;
+  --hero-height: 420px;
+  --page-max: 960px;
+  --font-display: Jost, Futura, "Century Gothic", system-ui, sans-serif;
+  --font-label: "Chakra Petch", ui-monospace, monospace;
+  --font-jp: "Noto Sans JP", "Hiragino Sans", sans-serif;
+}
+.t-wordmark { font-family: var(--font-display); font-size: 64px; line-height: 1; font-weight: 300; letter-spacing: -0.01em; }
+.t-display { font-family: var(--font-display); font-size: 58px; line-height: 1; font-weight: 300; letter-spacing: -0.02em; }
+.t-score { font-family: var(--font-display); font-size: 36px; line-height: 1; font-weight: 300; }
+.t-title { font-family: var(--font-display); font-size: 21px; line-height: 1.2; font-weight: 500; }
+.t-body { font-family: var(--font-display); font-size: 15px; line-height: 1.6; font-weight: 400; }
+.t-small { font-family: var(--font-display); font-size: 13.5px; line-height: 1.55; font-weight: 400; }
+.t-meta { font-family: var(--font-display); font-size: 12px; line-height: 1.4; font-weight: 400; }
+.t-eyebrow { font-family: var(--font-label); font-size: 11px; line-height: 1.4; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }
+.t-button { font-family: var(--font-label); font-size: 12px; line-height: 1; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.t-hero-sub { font-family: var(--font-label); font-size: 13px; line-height: 1.3; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; }

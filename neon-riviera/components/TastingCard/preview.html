@@ -1,0 +1,13 @@
+<!-- @dsCard group="Cards" height=330 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="rv-demo"></div>
+<script>
+  var R = window.Riviera, h = React.createElement;
+  var night = document.documentElement.getAttribute('data-theme') === 'night';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style: {width: 300}}, h(R.TastingCard, {number: 'No. 042', name: 'Dirty Martini', notes: 'Gin, dry vermouth, olive brine. Cold, saline and a little oily.', profile: [{label: 'Brine', value: 82}, {label: 'Botanical', value: 64}, {label: 'Citrus', value: 30}, {label: 'Body', value: 72}], score: '4.5', caption: 'out of 5 · Mar 2026'})));
+</script>
+</body>
+</html>

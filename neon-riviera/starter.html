@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Riviera starter</title>
+<script>document.documentElement.dataset.theme = localStorage.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/damiante/design@v1.0.0/neon-riviera/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/damiante/design@v1.0.0/neon-riviera/components/bundle.css">
+<style>
+  /* Page layout is the app's own; everything else comes from the system. */
+  .page { max-width: var(--page-max); margin: 0 auto; padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-6); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+  @media (max-width: 640px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  [data-theme="day"] .night-only, [data-theme="night"] .day-only { display: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="rv-nav" aria-label="Site">
+    <a class="rv-nav__mono" href="/">DT</a>
+    <div class="rv-nav__links">
+      <a class="rv-eyebrow" href="/" aria-current="page">Home</a>
+      <a class="rv-eyebrow" href="/about">About</a>
+    </div>
+  </nav>
+
+  <main class="page" style="padding: 0; margin: 0; max-width: none">
+    <section class="rv-hero">
+      <div class="rv-hero__art" aria-hidden="true">
+        <img class="day-only" src="https://cdn.jsdelivr.net/gh/damiante/design@v1.0.0/neon-riviera/assets/Scenes/riviera-day.svg" alt="">
+        <img class="night-only" src="https://cdn.jsdelivr.net/gh/damiante/design@v1.0.0/neon-riviera/assets/Scenes/riviera-night.svg" alt="">
+      </div>
+      <div class="rv-hero__text">
+        <span class="rv-eyebrow rv-hero__eyebrow">Section</span>
+        <h1 class="rv-hero__title">App name</h1>
+        <span class="rv-hero__sub">What it does</span>
+      </div>
+    </section>
+
+    <div class="rv-section-head"><span class="rv-eyebrow rv-section-head__num">01</span><span class="rv-eyebrow">Items</span><div class="rv-section-head__rule" aria-hidden="true"></div></div>
+    <div class="grid">
+      <article class="rv-card">
+        <div class="rv-card__meta rv-eyebrow"><span>Type</span><span>12 Dec 2026</span></div>
+        <h2 class="rv-card__title">A card</h2>
+        <p class="rv-card__body">Content goes in cards, three to a row.</p>
+        <div class="rv-chips"><span class="rv-chip rv-chip--active">Active</span><span class="rv-chip">Quiet</span></div>
+        <div class="rv-card__foot"><a class="rv-link" href="#">Read more →</a></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-card__meta rv-eyebrow"><span>Actions</span></div>
+        <h2 class="rv-card__title">Buttons</h2>
+        <p class="rv-card__body">One primary per view, paired with an outline.</p>
+        <div class="rv-card__foot"><button class="rv-btn rv-btn--primary">Save</button><button class="rv-btn rv-btn--outline">Preview</button></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-card__meta rv-eyebrow"><span>Settings</span></div>
+        <h2 class="rv-card__title">Theme</h2>
+        <p class="rv-card__body">Every page needs this switch somewhere.</p>
+        <div class="rv-seg" id="theme" role="group" aria-label="Theme"><button value="day">Day</button><button value="night">Night</button></div>
+      </article>
+    </div>
+  </main>
+</div>
+<script>
+  const root = document.documentElement, buttons = document.querySelectorAll('#theme button');
+  const sync = () => buttons.forEach(b => b.setAttribute('aria-pressed', b.value === root.dataset.theme));
+  buttons.forEach(b => b.addEventListener('click', () => { root.dataset.theme = localStorage.theme = b.value; sync(); }));
+  sync();
+</script>
+</body>
+</html>

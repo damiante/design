@@ -1,0 +1,13 @@
+<!-- @dsCard group="Scene" height=440 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="rv-demo"></div>
+<script>
+  var R = window.Riviera, h = React.createElement;
+  var night = document.documentElement.getAttribute('data-theme') === 'night';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style: {flex: 1, minWidth: 0}}, h(R.Hero, {eyebrow: (night ? 'Night' : 'Day') + ' mode · Nagai × cyberpunk', title: 'Damian Testa', subtitle: 'Neon Riviera', art: h('img', {src: night ? '../../assets/Scenes/riviera-night.svg' : '../../assets/Scenes/riviera-day.svg', alt: ''})})));
+</script>
+</body>
+</html>

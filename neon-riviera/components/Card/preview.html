@@ -1,0 +1,13 @@
+<!-- @dsCard group="Cards" height=260 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="rv-demo"></div>
+<script>
+  var R = window.Riviera, h = React.createElement;
+  var night = document.documentElement.getAttribute('data-theme') === 'night';
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style: {width: 300}}, h(R.Card, {eyebrow: 'Tools', meta: 'KLWP Designer', title: 'Panel', footer: h(R.Button, {block: true}, 'Export')}, h('p', {className: 'rv-card__body'}, 'Any content goes in a card: text, controls, a meter.'))));
+</script>
+</body>
+</html>

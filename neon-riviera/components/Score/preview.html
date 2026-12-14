@@ -1,0 +1,13 @@
+<!-- @dsCard group="Data" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preview</title></head>
+<body>
+<div id="root" class="rv-demo"></div>
+<script>
+  var R = window.Riviera, h = React.createElement;
+  var night = document.documentElement.getAttribute('data-theme') === 'night';
+  ReactDOM.createRoot(document.getElementById('root')).render(h(R.Score, {value: '4.5', caption: 'out of 5 · Mar 2026'}));
+</script>
+</body>
+</html>

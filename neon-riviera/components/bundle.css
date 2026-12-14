@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+JP:wght@700&display=swap");
+
+/* Neon Riviera components. Every value is a token from tokens.css.
+   Theme: <html data-theme="day"> or <html data-theme="night">. Square everywhere. */
+
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-display); }
+
+.rv-eyebrow { font-family: var(--font-label); font-size: 11px; line-height: 1.4; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+
+/* Card: 1px frame + the mat (6px ground inset, 1px accent-2 keyline) */
+.rv-card { position: relative; display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-5); background: var(--surface); border: 1px solid var(--frame); box-shadow: var(--mat); box-sizing: border-box; }
+.rv-card__meta { display: flex; justify-content: space-between; gap: var(--space-3); }
+.rv-card__title { margin: 0; font-family: var(--font-display); font-size: 21px; line-height: 1.2; font-weight: 500; color: var(--ink); }
+.rv-card__body { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+.rv-card__foot { margin-top: auto; display: flex; gap: var(--space-2); align-items: center; }
+
+/* Chips */
+.rv-chips { display: flex; flex-wrap: wrap; gap: var(--space-mat); }
+.rv-chip { display: inline-flex; align-items: center; height: var(--chip-height); padding: 0 10px; border: 1px solid var(--chip-line); background: var(--chip-bg); font-family: var(--font-display); font-size: 12px; color: var(--ink-2); box-sizing: border-box; }
+.rv-chip--active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* Text link */
+.rv-link { display: inline-flex; align-items: center; min-height: 32px; font-family: var(--font-label); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-text); text-decoration: none; }
+.rv-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Buttons */
+.rv-btn { height: var(--control-height); padding: 0 var(--space-4); border: 0; border-radius: 0; font-family: var(--font-label); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; box-sizing: border-box; }
+.rv-btn--primary { background: var(--accent); color: var(--on-accent); box-shadow: var(--glow-accent); }
+.rv-btn--outline { background: transparent; border: 1px solid var(--outline); color: var(--outline); }
+.rv-btn--block { width: 100%; }
+
+/* Focus, everywhere */
+.rv-btn:focus-visible, .rv-link:focus-visible, .rv-seg button:focus-visible, .rv-switch:focus-visible, .rv-range:focus-visible, .rv-nav a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Section head: number, label, rule */
+.rv-section-head { display: flex; align-items: center; gap: var(--space-3); }
+.rv-section-head__num { color: var(--accent-2-text); }
+.rv-section-head__rule { flex: 1; height: 1px; background: var(--rule); box-shadow: var(--glow-rule); }
+
+/* Segmented control */
+.rv-seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border: 1px solid var(--control-border); }
+.rv-seg button { height: var(--segment-height); border: 0; border-radius: 0; background: var(--control-bg); color: var(--control-ink); font-family: var(--font-label); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; }
+.rv-seg button[aria-pressed="true"] { background: var(--control-active-bg); color: var(--control-active-ink); }
+
+/* Switch */
+.rv-switch-row { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--ink-2); }
+.rv-switch { height: var(--control-height); padding: 0; border: 0; background: transparent; display: flex; align-items: center; cursor: pointer; }
+.rv-switch__track { position: relative; display: block; width: 46px; height: 26px; border-radius: var(--radius-switch); background: var(--track); }
+.rv-switch__knob { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: var(--radius-round); background: var(--on-accent); }
+.rv-switch[aria-pressed="true"] .rv-switch__track { background: var(--accent); }
+.rv-switch[aria-pressed="true"] .rv-switch__knob { left: 23px; }
+
+/* Range */
+.rv-field { display: flex; flex-direction: column; gap: var(--space-mat); }
+.rv-field__label { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-2); }
+.rv-field__value { font-family: var(--font-label); }
+.rv-range { width: 100%; margin: 0; accent-color: var(--accent); }
+
+/* Meter rows */
+.rv-meter { display: flex; flex-direction: column; gap: 7px; }
+.rv-meter__row { display: grid; grid-template-columns: 70px minmax(0, 1fr); align-items: center; gap: 10px; font-size: 12px; color: var(--ink-2); }
+.rv-meter__track { height: 6px; background: var(--track); }
+.rv-meter__fill { height: 100%; background: var(--accent); }
+
+/* Score */
+.rv-score { display: flex; align-items: baseline; gap: var(--space-2); }
+.rv-score__value { font-family: var(--font-display); font-size: 36px; line-height: 1; font-weight: 300; color: var(--ink); }
+.rv-score__caption { font-size: 12px; color: var(--muted); }
+
+/* Hero: a scene illustration with the wordmark over its sky */
+.rv-hero { position: relative; height: var(--hero-height); overflow: hidden; background: var(--scene-sky-top); }
+.rv-hero__art, .rv-hero__art > img, .rv-hero__art > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
+.rv-hero__text { position: absolute; top: 34px; left: var(--space-8); right: var(--space-8); display: flex; flex-direction: column; gap: var(--space-2); max-width: 520px; }
+.rv-hero--right .rv-hero__text { left: auto; align-items: flex-end; text-align: right; }
+.rv-hero__eyebrow { color: var(--on-scene-muted); }
+.rv-hero__title { margin: 0; font-family: var(--font-display); font-size: 64px; line-height: 1; font-weight: 300; letter-spacing: -0.01em; color: var(--on-scene); text-shadow: var(--glow-wordmark); }
+.rv-hero__sub { font-family: var(--font-label); font-size: 13px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--on-scene-accent); }
+@media (max-width: 640px) { .rv-hero { height: 300px; } .rv-hero__title { font-size: 44px; } .rv-hero__text { left: 20px; right: 20px; } }
+
+/* Display headline */
+.rv-display { margin: 0; font-family: var(--font-display); font-size: 58px; line-height: 1; font-weight: 300; letter-spacing: -0.02em; color: var(--ink); text-shadow: var(--glow-display); }
+
+/* Site nav */
+.rv-nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; padding-top: var(--space-2); border-top: 1px solid var(--line); }
+.rv-nav__mono { font-family: var(--font-display); font-size: 18px; font-weight: 500; letter-spacing: 0.3em; color: var(--monogram); text-decoration: none; }
+.rv-nav__links { display: flex; flex-wrap: wrap; gap: 0 var(--space-6); }
+.rv-nav a.rv-eyebrow { display: inline-flex; align-items: center; min-height: var(--control-height); color: var(--ink); text-decoration: none; }
+
+/* Preview helper */
+.rv-demo { padding: var(--space-5); display: flex; gap: var(--space-4); align-items: flex-start; flex-wrap: wrap; }
