@@ -4,7 +4,7 @@ Shared design systems for my web apps. Each folder is one self-contained system,
 
 | System | Link to give an agent |
 |---|---|
-| [Neon Riviera](neon-riviera/) | `https://github.com/damiante/design/tree/v1.0.0/neon-riviera` |
+| [Neon Riviera](neon-riviera/) | `https://github.com/damiante/design/tree/v1.0.1/neon-riviera` |
 
 Usage: "Restructure the UI of this web app using this design system: \<link\>". The folder's README tells the agent how to load it.
 
